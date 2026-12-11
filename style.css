@@ -1,0 +1,22 @@
+@charset "utf-8";
+body {
+	background-color: mediumpurple;
+	
+	}
+
+img {
+		width: 800px;
+	}
+	
+
+h1 {
+	
+	color: lightblue;
+}
+h6 {
+	
+	color: lightblue;
+}
+#bigone{
+	width: 2000px;
+}
